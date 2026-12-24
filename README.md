@@ -32,3 +32,7 @@ The earlier files are preserved on the `original-backup` branch.
 ## Limitations
 
 Iris is a tiny, clean teaching dataset, so this project shows the workflow, not modelling skill.
+
+## Licence
+
+Released under the [MIT License](LICENSE).
